@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Live Catcher",
+  "version": "1.8.0",
+  "description": "Opent automatisch een Twitch-tab zodra een van jouw kanalen live gaat, houdt de stream spelend en sluit de tab na afloop.",
+  "minimum_chrome_version": "111",
+  "permissions": ["storage", "alarms", "contentSettings", "debugger", "scripting", "tabGroups"],
+  "host_permissions": ["https://www.twitch.tv/*", "https://gql.twitch.tv/*"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "action": { "default_popup": "popup.html", "default_icon": "icon.png" },
+  "icons": { "128": "icon.png" },
+  "content_scripts": [
+    {
+      "matches": ["https://www.twitch.tv/*"],
+      "js": ["keepalive.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}

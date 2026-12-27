@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <title>Live Catcher</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="icon.png" alt="" width="40" height="40">
+    <h1>Live <span>Catcher.</span></h1>
+  </header>
+
+  <form id="form">
+    <input id="name" aria-label="Twitch-kanaal" placeholder="Kanaalnaam of URL" autocomplete="off" spellcheck="false" autofocus>
+    <button type="submit">Voeg toe</button>
+  </form>
+  <p id="error" role="alert"></p>
+
+  <ul id="list"></ul>
+
+  <footer>
+    <span id="checked"></span>
+    <a href="overview.html" target="_blank">Puntenoverzicht ↗</a>
+  </footer>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

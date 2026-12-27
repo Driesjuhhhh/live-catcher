@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Puntenoverzicht · Live Catcher</title>
+  <link rel="stylesheet" href="overview.css">
+</head>
+<body>
+  <div class="bg" aria-hidden="true"><span></span><span></span><span></span></div>
+  <main>
+    <p class="eyebrow"><img src="icon.png" alt="" width="28" height="28"><b>[01]</b> Live Catcher <i aria-hidden="true"></i></p>
+    <h1>Gewonnen <span>points.</span></h1>
+    <p class="intro">Wat er bij kwam in de tabs die de extension voor je opende. Ververst vanzelf.</p>
+
+    <dl>
+      <div><dt>Totaal gewonnen</dt><dd id="total"></dd></div>
+      <div><dt>Nu live</dt><dd id="live"></dd></div>
+      <div><dt>Kanalen</dt><dd id="count"></dd></div>
+    </dl>
+
+    <form id="form">
+      <input id="name" aria-label="Twitch-kanaal" placeholder="Kanaalnaam of URL" autocomplete="off" spellcheck="false">
+      <button type="submit">Voeg toe</button>
+    </form>
+    <p id="error" role="alert"></p>
+
+    <ul id="cards"></ul>
+  </main>
+  <script type="module" src="overview.js"></script>
+</body>
+</html>
