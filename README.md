@@ -25,3 +25,6 @@ Chrome-extensie die een Twitch-tab op de achtergrond opent zodra een van jouw ka
 - De live-status komt van Twitch' niet-gedocumenteerde web-API.
 
 Test: `node --test`
+
+## Licentie
+[MIT](LICENSE): vrij te bekijken en te hergebruiken.
