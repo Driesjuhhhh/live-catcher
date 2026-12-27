@@ -3,9 +3,7 @@
 Chrome-extensie die een Twitch-tab op de achtergrond opent zodra een van jouw kanalen live gaat.
 
 ## Installeren
-1. Ga naar `chrome://extensions` en zet **Ontwikkelaarsmodus** aan.
-2. Klik **Uitgepakte extensie laden** en kies deze map.
-3. Klik op het Live Catcher-icoon en voeg kanalen toe.
+Zie [INSTALL.md](INSTALL.md).
 
 ## Goed om te weten
 - Geopende tabs komen in de paarse tabgroep "Twitch".
